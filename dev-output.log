@@ -1,0 +1,33 @@
+
+> nextjs_tailwind_shadcn_ts@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://21.0.11.223:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 1786ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.7s (888 modules)
+ GET / 200 in 6289ms
+ ○ Compiling /evaluacion-v1.1 ...
+ ✓ Compiled /evaluacion-v1.1 in 1621ms (1011 modules)
+ GET /evaluacion-v1.1 200 in 1981ms
+ GET / 200 in 151ms
+ ○ Compiling /versiones ...
+ ✓ Compiled /versiones in 783ms (958 modules)
+ GET /versiones 200 in 927ms
+ ✓ Compiled /evaluacion-v1.1 in 174ms (590 modules)
+ GET /evaluacion-v1.1 200 in 351ms
+ ✓ Compiled in 493ms (452 modules)
+ ✓ Compiled in 318ms (452 modules)
+ ✓ Compiled in 303ms (452 modules)
+ ✓ Compiled in 307ms (452 modules)
+ ✓ Compiled in 282ms (452 modules)
+ ✓ Compiled in 293ms (452 modules)
+ ✓ Compiled / in 462ms (501 modules)
+ GET / 200 in 825ms
+ ✓ Compiled /evaluacion-v1.1 in 294ms (573 modules)
+ GET /evaluacion-v1.1 200 in 453ms
